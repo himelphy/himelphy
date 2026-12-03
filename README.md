@@ -30,18 +30,16 @@ I develop R and Shiny applications designed to simplify research and educational
 
 | Project | Description |
 |---|---|
-| **ForestSight** | Tool for generating and customizing forest plots. |
+| **ForestSight** | Tool for teaching forest plot. |
 | **ItemSight** | Application for item analysis and assessment-related statistics. |
-| **EffectSight** | Tools for effect-size calculations and statistical interpretation. |
+| **EffectSight** | Tools for teaching effect size. |
 
 
 ### Clinical and Medical Applications
 
 | Project | Description |
 |---|---|
-
 | **ECGSight** | ECG-based learning and educational activities. |
-| **CleanSight** | Data cleaning and preprocessing workflows. |
 | **MLSight** | Machine learning workflow support. |
 
 ### Medical Education and Academic Productivity
